@@ -7,7 +7,7 @@
 </p>
 
 
-💻 3rd Year Computer Science Student  
+💻 Computer Science Student  
 🚀 Aspiring Developer  
 
 
